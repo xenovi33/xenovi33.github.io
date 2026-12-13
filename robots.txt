@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 배포 주소: https://xenovi33.github.io (나중에 도메인을 사면 아래 주소를 바꿔 주세요.)
+Sitemap: https://xenovi33.github.io/sitemap.xml
